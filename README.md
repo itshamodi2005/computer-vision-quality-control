@@ -28,7 +28,15 @@ For non-commercial educational use only. The dataset is CC BY-NC-SA 4.0; obtain 
 python kolektor_benchmark.py --download
 ```
 
-[Benchmark workflow](https://github.com/itshamodi2005/computer-vision-quality-control/actions/workflows/kolektor-benchmark.yml). No numerical results are claimed before execution succeeds. This custom split is not the authors' official fold assignment, and scores are not directly comparable to published results.
+[Benchmark workflow](https://github.com/itshamodi2005/computer-vision-quality-control/actions/workflows/kolektor-benchmark.yml). [Verified benchmark run, 2026-12-04](https://github.com/itshamodi2005/computer-vision-quality-control/actions/runs/47401495092): 399 images, 52 defective, 50 physical items, 72 features.
+
+| Model | Mean average precision | Mean balanced accuracy |
+| --- | ---: | ---: |
+| Prior baseline | 0.1302 | 0.5000 |
+| Logistic regression | 0.7489 | 0.8235 |
+| Random forest | 0.8460 | 0.8809 |
+
+Random forest detected 42 of 52 defective images across the three held-out folds, missing 10. This is a small controlled dataset, not validation for factory deployment. Archive SHA-256: `1896de39f026d1ad5c71812642f806177988c5d95b987e7cb118581f615923a4`. This custom split is not the authors' official fold assignment, and scores are not directly comparable to published results.
 
 Citation: Tabernik, D., Šela, S., Skvarč, J., & Skočaj, D. (2019). Segmentation-Based Deep-Learning Approach for Surface-Defect Detection. *Journal of Intelligent Manufacturing*. [DOI](https://doi.org/10.1007/s10845-019-01476-x). Dataset: ViCoS Lab and Kolektor Group, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
