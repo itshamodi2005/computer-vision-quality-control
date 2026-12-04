@@ -18,6 +18,20 @@ An AI-assisted learning project exploring computer vision for industrial quality
 
 The dataset contains 480 training images and 150 held-out images generated using different random seeds. Features include residual intensity percentiles, gradient statistics and connected-component geometry. A random forest predicts image-level labels. No neural network or learned object detection model is used. The residual mask is a heuristic, not learned segmentation.
 
+## Separate industrial image experiment (educational use only)
+
+The additional benchmark uses [KolektorSDD](https://www.vicos.si/resources/kolektorsdd/), box-annotation release, containing 399 actual industrial images from 50 physical items. Binary defect labels are derived from annotations; annotation pixels are not model features. The image model uses overlapping square tiles and grouped three-fold evaluation to avoid mixing views of the same item. This is a separate binary task; the public synthetic three-class demo is unchanged.
+
+For non-commercial educational use only. The dataset is CC BY-NC-SA 4.0; obtain permission from the authors before commercial use. Images and model weights are not redistributed. The code downloads the official archive only on request.
+
+```bash
+python kolektor_benchmark.py --download
+```
+
+[Benchmark workflow](https://github.com/itshamodi2005/computer-vision-quality-control/actions/workflows/kolektor-benchmark.yml). No numerical results are claimed before execution succeeds. This custom split is not the authors' official fold assignment, and scores are not directly comparable to published results.
+
+Citation: Tabernik, D., Šela, S., Skvarč, J., & Skočaj, D. (2019). Segmentation-Based Deep-Learning Approach for Surface-Defect Detection. *Journal of Intelligent Manufacturing*. [DOI](https://doi.org/10.1007/s10845-019-01476-x). Dataset: ViCoS Lab and Kolektor Group, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
 ## Run locally
 
 ```bash
