@@ -1,5 +1,9 @@
 # Surface Inspection Lab
 
+**[Live demo](https://mohamad-quality-control.streamlit.app/)** (free host may need to wake up).
+
+[![Tests](https://github.com/itshamodi2005/computer-vision-quality-control/actions/workflows/tests.yml/badge.svg)](https://github.com/itshamodi2005/computer-vision-quality-control/actions/workflows/tests.yml)
+
 An AI-assisted learning project exploring computer vision for industrial quality control. The model classifies synthetic grayscale surfaces into normal, scratch and pit categories. It is not a validated manufacturing system.
 
 ## Demo features
